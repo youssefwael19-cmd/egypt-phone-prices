@@ -1,0 +1,1142 @@
+{
+  "meta": {
+    "currency": "EGP",
+    "checked": "2026-12-12",
+    "note": "الأسعار من صفحات المنتجات على Jumia و Noon مصر. السعر يخص الموديل والسعة المكتوبة وقد يتغير في أي وقت."
+  },
+  "categories": [
+    {
+      "slug": "washing-machines",
+      "name": "غسالات ملابس",
+      "title": "أسعار غسالات الملابس في مصر",
+      "intro": "أسعار أشهر غسالات الملابس في السوق المصري، من 6 إلى 9 كيلو، مع السعة والسعر في المتاجر. الأسعار للغسالات الأوتوماتيك الفول اوتوماتيك وفوق أوتوماتيك، بدون أسعار التقسيط.",
+      "buying": "للأسرة من 3 إلى 4 أفراد، 7 أو 8 كيلو كافية. لو عندك بطاطين وأغطية كبيرة كل شتاء، خد 9 كيلو أو أكثر. السعة المكتوبة هي وزن الغسيل الجاف، مش وزن الملابس المبلولة.",
+      "models": [
+        {
+          "name": "Zanussi ZWF8221SL8 — فول أوتوماتيك",
+          "capacity": "8 كجم",
+          "note": "موتور إنفرتر و1200 لفة، من أكثر الموديلات طلباً في مصر.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 20500,
+              "url": "https://www.jumia.com.eg/zanussi-zwf8221sl8-automatic-washing-machine-8kg-1200rpm-digital-multi-program-silver-inverter-motor-black-lens-door-with-chrome-ring-133409701.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Zanussi ZWF8240SS6 — فول أوتوماتيك",
+          "capacity": "8 كجم",
+          "note": "بديل أرخص من نفس العلامة، موتور عادي و1200 لفة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 17900,
+              "url": "https://www.jumia.com.eg/zanussi-zwf8240ss6-automatic-washing-machine-8kg-1200rpm-digital-multi-program-silver-universal-motor-black-door-with-silver-ring-133409697.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "LG F4Y2TYG6X — فول أوتوماتيك",
+          "capacity": "8 كجم",
+          "note": "واي فاي وتحكم من الموبايل، سعر أعلى مقابل الإضافات.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 21799,
+              "url": "https://www.noon.com/egypt-ar/search/?q=LG%20F4Y2TYG6X",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "TORNADO TWE-TLN09RDS — تحميل علوي",
+          "capacity": "9 كجم",
+          "note": "تحميل علوي بطلمبة، مناسب للمساحات الضيقة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 15059,
+              "url": "https://www.jumia.com.eg/tornado-washing-machine-top-automatic-9-kg-pump-dark-silver-twe-tln09rds-tornado-mpg3851265.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "TORNADO TWT-TLN08LSL — تحميل علوي",
+          "capacity": "8 كجم",
+          "note": "أرخص بديل علوي بضمان محلي وسعر أقل من 12 ألف.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 11680,
+              "url": "https://www.jumia.com.eg/tornado-washing-machine-8-kg-pump-silver-twt-tln08lsl-135433056.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Argosta — فول أوتوماتيك",
+          "capacity": "6 كجم",
+          "note": "الأرخص في القائمة، مناسب لشخص أو شخصين.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 11399,
+              "url": "https://www.jumia.com.eg/argosta-front-load-washing-machine-6kg-1000-rpm-made-in-turkey-134587356.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Fresh — فوق أوتوماتيك",
+          "capacity": "6 كجم",
+          "note": "سعر اقتصادي جداً، مناسب للاستخدام الخفيف.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 7750,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%BA%D8%B3%D8%A7%D9%84%D8%A9%20%D9%81%D8%B1%D9%8A%D8%B4%206%20%D9%83%D9%8A%D9%84%D9%88",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Zanussi ZWF8240BX5 — فول أوتوماتيك",
+          "capacity": "8 كجم",
+          "note": "نسخة سوداء من نفس العائلة بسعر أقل من موديل الإنفرتر.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 17999,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%B2%D8%A7%D9%86%D9%88%D8%B3%D9%8A%20ZWF8240BX5",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "refrigerators",
+      "name": "ثلاجات",
+      "title": "أسعار الثلاجات في مصر",
+      "intro": "أسعار أشهر الثلاجات النوفروست في مصر، من 330 إلى 473 لتر، مع السعة والسعر. كل الأسعار للثلاجات ذات البابين أو الثلاثة أبواب المتوفرة في المتاجر المصرية.",
+      "buying": "احسب لتر لكل فرد: من 80 إلى 100 لتر كافية. أسرة من 4 أفراد تحتاج 350 إلى 400 لتر. النوفروست أفضل في الرطوبة العالية، لكن الثلاجة العادية أرخص وأقل في استهلاك الكهرباء أحياناً.",
+      "models": [
+        {
+          "name": "Midea MDRB489FGN46 — نوفروست",
+          "capacity": "330 لتر",
+          "note": "سعر جيد مقابل السعة، شاشة خارجية وإضاءة LED.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 21936,
+              "url": "https://www.jumia.com.eg/midea-mdrb489fgn46-2-door-bottom-freezer-fridge-330l-no-frost-led-light-external-display-adjustable-racks-steel-finish-133536670.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Beko RDNE400K02DXIEG — نوفروست",
+          "capacity": "350 لتر",
+          "note": "علامة تركية معروفة، 350 لتر بأقل من 19 ألف.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 18599,
+              "url": "https://www.jumia.com.eg/beko-refrigerator-350-liters-no-frostsilver-rdne400k02dxieg-135310244.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Fresh FNT-BR400BS — نوفروست",
+          "capacity": "369 لتر",
+          "note": "بابان وفريزر سفلي، سعر متوسط وسعة أكبر.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 20410,
+              "url": "https://www.jumia.com.eg/fresh-refrigerator-no-frost-369-liter-2-doors-fnt-br400bs-silver-135133996.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Beko RDNE420KD — نوفروست",
+          "capacity": "390 لتر",
+          "note": "سعة أكبر من 350 لتر بفرق سعر بسيط.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 20314,
+              "url": "https://www.jumia.com.eg/beko-no-frost-refrigerator-390-liters-silver-rdne420kd-134215238.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Haier HRF-672VCFMBLEG — نوفروست إنفرتر",
+          "capacity": "473 لتر",
+          "note": "الأكبر في القائمة، مناسب للأسرة الكبيرة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 33399,
+              "url": "https://www.jumia.com.eg/haier-no-frost-inverter-refrigerator-473l-grey-hrf-672vcfmbleg-135008691.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Passap FGV-480 Digital — نوفروست",
+          "capacity": "403 لتر",
+          "note": "تصنيع تركي، 18 قدم، بسعر أقل من 30 ألف.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 27999,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%A8%D8%A7%D8%B3%D8%A7%D8%A8%20FGV-480",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Passap FGV-500 Digital — نوفروست",
+          "capacity": "451 لتر",
+          "note": "20 قدم، أكبر سعة في فئة سعرية متوسطة.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 29999,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%A8%D8%A7%D8%B3%D8%A7%D8%A8%20FGV-500",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "air-conditioners",
+      "name": "تكييفات",
+      "title": "أسعار التكييفات في مصر",
+      "intro": "أسعار تكييفات السبليت في مصر، من 1.5 حصان إلى 3 حصان، بارد أو بارد وساخن، مع السعر والسعة المناسبة لكل غرفة.",
+      "buying": "الحصان الواحد يبرد حوالي 10 إلى 12 متر مربع. غرفة 4×4 متر (16 متر) تحتاج 1.5 حصان. الصالون الكبير أو الغرفة المعرضة للشمس يحتاج 2.25 حصان أو أكثر. الإنفرتر يوفر كهرباء لكن سعره أعلى.",
+      "models": [
+        {
+          "name": "Midea MSET-12CRDN8F-Q8 — إنفرتر بارد فقط",
+          "capacity": "1.5 حصان",
+          "note": "إنفرتر موفر للكهرباء، الأكثر طلباً لغرف النوم.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 24500,
+              "url": "https://www.jumia.com.eg/midea-1.5-hp-split-air-conditioner-cooling-only-inverter-energy-saving-eco-master-new-design-mset-12crdn8f-q8-1.5-134176855.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Midea MSEFT-12CRN8F-Q8 — Xtreme Pro بارد فقط",
+          "capacity": "1.5 حصان",
+          "note": "أرخص بديل من ميديا بنفس السعة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 19435,
+              "url": "https://www.jumia.com.eg/midea-xtreme-pro-1.5-hp-cooling-only-air-conditioner-mseft-12crn8f-q8-134468376.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Midea MSEFT-18CRN8F-Q8 — Xtreme Pro بارد فقط",
+          "capacity": "2.25 حصان",
+          "note": "مناسب لغرفة كبيرة أو صالون حتى 30 متر.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 32200,
+              "url": "https://www.jumia.com.eg/midea-extreme-pro-2.25-hp-cooling-only-air-conditioner-mseft-18crn8f-q8-134981506.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Hyundai HYU-TAC — إنفرتر بارد وساخن",
+          "capacity": "1.5 حصان",
+          "note": "بارد وساخن بسعر أقل من 20 ألف، ميزة للشتاء.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 18999,
+              "url": "https://www.jumia.com.eg/hyundai-split-air-conditioner-1.5-hp-cooling-heating-inverter-hyu-tac-1.5-hp-inv-135197839.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Hyundai HYU-TAC — إنفرتر بارد وساخن",
+          "capacity": "3 حصان",
+          "note": "للصالات الكبيرة حتى 45 متر تقريباً.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 39999,
+              "url": "https://www.jumia.com.eg/hyundai-split-air-conditioner-3-hp-cooling-heating-inverter-hyu-tac-3-hp-inv-135197837.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Carrier Optimax — بارد وساخن",
+          "capacity": "3 حصان",
+          "note": "علامة أغلى، مناسبة للمساحات الكبيرة والاستخدام الطويل.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 53599,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%AA%D9%83%D9%8A%D9%8A%D9%81%20%D9%83%D8%A7%D8%B1%D9%8A%D8%B1%203%20%D8%AD%D8%B5%D8%A7%D9%86",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "televisions",
+      "name": "تلفزيونات",
+      "title": "أسعار التلفزيونات الذكية في مصر",
+      "intro": "أسعار التلفزيونات الذكية في مصر من 32 إلى 65 بوصة، بدقة Full HD و4K، مع السعر في المتاجر المصرية.",
+      "buying": "المسافة بينك وبين التلفزيون تحدد المقاس: 43 بوصة مناسبة من 2 إلى 2.5 متر، و55 بوصة من 2.5 إلى 3 أمتار. لا تشتري 4K لشاشة أقل من 43 بوصة، الفرق لن يظهر.",
+      "models": [
+        {
+          "name": "Samsung UA65U8000HUXEG — Crystal UHD 4K",
+          "capacity": "65 بوصة",
+          "note": "أكبر شاشة في القائمة وأفضل قيمة لصالون كبير.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 24999,
+              "url": "https://www.jumia.com.eg/65-inch-crystal-uhd-tv-u8000h-4k-crystal-processor-4k-upscaling-q-symphonysamsung-tv-plus-secured-by-knox-ua65u8000huxeg-2026-model-samsung-mpg3930621.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Samsung UA55U8000HUXEG — Crystal UHD 4K",
+          "capacity": "55 بوصة",
+          "note": "المقاس الأكثر مبيعاً لغرف المعيشة المتوسطة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 20499,
+              "url": "https://www.jumia.com.eg/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-samsung-vision-ai-2026-samsung-mpg3930613.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Samsung UA50U8000HUXEG — Crystal UHD 4K",
+          "capacity": "50 بوصة",
+          "note": "بديل أصغر وأرخص بفرق واضح في السعر.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 18499,
+              "url": "https://www.jumia.com.eg/50-inch-crystal-uhd-tv-50u8000h-4k-crystal-processor-4k-upscaling-q-symphonysamsung-tv-plus-secured-by-knox-ua50u8000huxeg-2026-model-samsung-mpg3971819.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Samsung UA55M70HAUXEG — Mini LED 4K",
+          "capacity": "55 بوصة",
+          "note": "Mini LED بإضاءة أفضل من Crystal، بفرق سعر بسيط.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 23899,
+              "url": "https://www.jumia.com.eg/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-ua55m70hauxeg-2026-samsung-mpg3959015.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "LG 43NU850B6LA — NanoCell 4K",
+          "capacity": "43 بوصة",
+          "note": "4K بحجم صغير، مناسب لغرفة النوم.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 15999,
+              "url": "https://www.jumia.com.eg/lg-nano-4k-uhd-ai-nu85-smart-tv-43-inch-43nu850b6la-135236842.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Hyundai — QLED 4K WebOS",
+          "capacity": "55 بوصة",
+          "note": "QLED بسعر أقل من سامسونج، ونظام WebOS سهل.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 19499,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%20%D9%87%D9%8A%D9%88%D9%86%D8%AF%D8%A7%D9%8A%2055",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Samsung H5000F — HD",
+          "capacity": "32 بوصة",
+          "note": "أرخص شاشة ذكية، مناسبة للمطبخ أو غرفة صغيرة.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 10021,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC%2032%20H5000F",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Hoho HO4306S1 — Full HD أندرويد",
+          "capacity": "43 بوصة",
+          "note": "أرخص 43 بوصة ذكية في القائمة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 9049,
+              "url": "https://www.jumia.com.eg/hoho-hoho-43-inch-full-hd-android-smart-led-tv-model-ho4306s1-black-133674105.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "microwaves",
+      "name": "ميكروويف",
+      "title": "أسعار الميكروويف في مصر",
+      "intro": "أسعار الميكروويف في مصر من 20 إلى 45 لتر، مع الشواية وبدونها. الأسعار لأشهر الماركات المتوفرة في مصر: أريون، ميديا، سامسونج، توشيبا، إل جي.",
+      "buying": "20 إلى 25 لتر كافية لأسرة من 4 أفراد. الشواية تفرق لو بتعمل فراخ أو تسخين حاجات محتاجة قرمشة. القدرة بالوات أهم من الحجم: 1000 وات أو أكثر أسرع في التسخين.",
+      "models": [
+        {
+          "name": "Arion AR-MWM-25B — ميكانيكي",
+          "capacity": "25 لتر",
+          "note": "أرخص ميكروويف عملي، تحكم ميكانيكي بسيط.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 4499,
+              "url": "https://www.jumia.com.eg/arion-microwave-oven-mechanical-control-25-l1320-w-ar-mwm-25b-black-135126051.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Midea MM8P022VV — 25 لتر",
+          "capacity": "25 لتر",
+          "note": "سعر أقل من أريون بنفس السعة تقريباً.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 4999,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%88%D9%8A%D9%81%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%2025%20%D9%84%D8%AA%D8%B1",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Arion AR-MWD-25 S — بالشواية",
+          "capacity": "25 لتر",
+          "note": "شواية وتحمكم ديجيتال بفرق ألف جنيه عن الميكانيكي.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 5499,
+              "url": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Arion AR-MWD-30 S — بالشواية",
+          "capacity": "30 لتر",
+          "note": "سعة أكبر للأسرة الكبيرة أو الأطباق الكبيرة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 5899,
+              "url": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Jacky NGM-2002-B — 20 لتر",
+          "capacity": "20 لتر",
+          "note": "أرخص خيار في القائمة، للاستخدام البسيط.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 3799,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%88%D9%8A%D9%81%20%D8%AC%D8%A7%D9%83%2020%20%D9%84%D8%AA%D8%B1",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Toshiba ML3-EM45PFI — إنفرتر",
+          "capacity": "45 لتر",
+          "note": "أكبر سعة، مناسب للعيادات والمطابخ الكبيرة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 9299,
+              "url": "https://www.jumia.com.eg/toshiba-microwave-45-liters-solo-1200w-origin-inverter-ml3-em45pfimb-134766806.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Samsung MG40DG5525AGSG — بالشواية",
+          "capacity": "40 لتر",
+          "note": "علامة سامسونج وسعة كبيرة، الأغلى في القائمة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 11999,
+              "url": "https://www.jumia.com.eg/samsung-grill-microwave-oven-40-liter-microwave-power-1500-1650w-black-mg40dg5525agsg-135255272.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "LG MH8265DIS — بالشواية",
+          "capacity": "42 لتر",
+          "note": "إنفرتر وشواية، للسعة الكبيرة مع الاستخدام المتكرر.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 12999,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%88%D9%8A%D9%81%20%D8%A5%D9%84%20%D8%AC%D9%8A%2042%20%D9%84%D8%AA%D8%B1",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ovens",
+      "name": "أفران",
+      "title": "أسعار الأفران الكهربائية في مصر",
+      "intro": "أسعار الأفران الكهربائية في مصر من 36 إلى 55 لتر، مع الشواية والمروحة. الأسعار للأفران المنفصلة (الكاونتر توب) وليست أفران البلت إن.",
+      "buying": "45 إلى 50 لتر تكفي أسرة من 4 أفراد. المروحة تفرق في توزيع الحرارة والخبز. لو هتخبز كتير، خد فرن بمروحة وباب زجاج مزدوج. راجع القدرة بالوات قبل الشراء.",
+      "models": [
+        {
+          "name": "Arion AR-5200 PDG — باب زجاج مزدوج",
+          "capacity": "50 لتر",
+          "note": "أكبر سعة في القائمة، 2000 وات.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 5499,
+              "url": "https://www.jumia.com.eg/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Arion AR-4502 D",
+          "capacity": "46 لتر",
+          "note": "أرخص أريون، مناسب للاستخدام اليومي.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 3579,
+              "url": "https://www.jumia.com.eg/arion-electric-oven-46-liters-black-ar-4502-d-133632651.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Grohe GVL480V2W — شواية",
+          "capacity": "48 لتر",
+          "note": "2200 وات بسعر أقل من 2300 جنيه.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 2199,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%81%D8%B1%D9%86%20%D8%AC%D8%B1%D9%88%D9%87%2048%20%D9%84%D8%AA%D8%B1",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Fresh — شواية",
+          "capacity": "48 لتر",
+          "note": "سعر متوسط مع شواية، من ماركة مشهورة في مصر.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 2930,
+              "url": "https://www.jumia.com.eg/fresh-oven-black-48-liter-grill-crystattle-500017151-134254105.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "I Home — شواية ومروحة",
+          "capacity": "55 لتر",
+          "note": "أكبر سعة بسعر أقل من 2200 جنيه.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 2070,
+              "url": "https://www.jumia.com.eg/electric-oven-grill-w-lamb-fan-55l-i-home-mpg871819.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "AKAI AK-45LT — شواية وتايمر",
+          "capacity": "45 لتر",
+          "note": "2200 وات مع ضمان سنة، صغير وعملي.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 1699,
+              "url": "https://www.jumia.com.eg/akai-electric-oven-45l-2200w-grill-function-built-in-timer-even-heat-distribution-model-ak-45lt-1-year-warranty-134618615.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Kumtel KF-3100",
+          "capacity": "36 لتر",
+          "note": "الأصغر والأرخص، مناسب لشخص أو شخصين.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 1555,
+              "url": "https://www.jumia.com.eg/kumtel-electric-countertop-oven-36-liters-1420-w-38-cm-kf-3100-134265970.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "water-heaters",
+      "name": "سخانات مياه",
+      "title": "أسعار سخانات المياه في مصر",
+      "intro": "أسعار سخانات المياه الكهربائية والغاز في مصر، من 6 لتر إلى 80 لتر، مع السعة والسعر ونوع السخان.",
+      "buying": "احسب 30 لتر للشخص الواحد تقريباً. أسرة من 4 أفراد تحتاج 50 إلى 80 لتر. السخان الكهربائي أسهل في التركيب، والغاز أرخص في التشغيل لو الغاز متوفر. راجع الضغط الكهربائي قبل الشراء.",
+      "models": [
+        {
+          "name": "Olympic OYE05021WN — Hero Plus Turbo",
+          "capacity": "50 لتر",
+          "note": "الأكثر انتشاراً في مصر، كهربائي 50 لتر.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 4699,
+              "url": "https://www.jumia.com.eg/olympic-electric-water-heater-oye05021wn-hero-plus-turbo-50-litre-689768.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Zanussi ZYE05031WN — Termo Plus",
+          "capacity": "50 لتر",
+          "note": "بديل أرخص من أوليمبيك بنفس السعة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 3999,
+              "url": "https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Fresh Relax — كهربائي",
+          "capacity": "50 لتر",
+          "note": "أرخص 50 لتر في القائمة، ضمان محلي.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 3294,
+              "url": "https://www.jumia.com.eg/fresh-electric-water-heater-relax-50-liters-133987534.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Fresh Relax — كهربائي",
+          "capacity": "30 لتر",
+          "note": "مناسب لشخص أو شخصين أو حمام صغير.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 3222,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%B3%D8%AE%D8%A7%D9%86%20%D9%81%D8%B1%D9%8A%D8%B4%2030%20%D9%84%D8%AA%D8%B1",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Olympic — ديجيتال Hero Plus",
+          "capacity": "50 لتر",
+          "note": "تحكم ديجيتال وحماية من التسخين الزائد.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 4800,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%B3%D8%AE%D8%A7%D9%86%20%D8%A3%D9%88%D9%84%D9%8A%D9%85%D8%A8%D9%8A%D9%83%2050%20%D9%84%D8%AA%D8%B1",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "TORNADO GHE-C06CTE-W — غاز",
+          "capacity": "6 لتر",
+          "note": "سخان غاز فوري، أرخص في التشغيل لكن يحتاج تركيب.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 5199,
+              "url": "https://www.jumia.com.eg/ghe-c06cte-w-6l-gas-water-heater-white-tornado-mpg3851231.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "TORNADO EWH-S45CSE-S — ديجيتال",
+          "capacity": "45 لتر",
+          "note": "ديجيتال بشاشة، الأغلى في القائمة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 10199,
+              "url": "https://www.jumia.com.eg/tornado-electric-water-heater-45-l-digital-silver-ewh-s45cse-s-116162241.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Ariston PRO 80 H EG — أفقي",
+          "capacity": "80 لتر",
+          "note": "أكبر سعة، مناسب لأسرة كبيرة وحمامين.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 8363,
+              "url": "https://www.jumia.com.eg/ariston-electric-water-heater-horizontal80-literwhite-pro-80-h-eg-134172003.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "small-kitchen-appliances",
+      "name": "أجهزة مطبخ صغيرة",
+      "title": "أسعار القلايات الهوائية والأجهزة الصغيرة في مصر",
+      "intro": "أسعار القلايات الهوائية (الإير فراير) في مصر، أكثر الأجهزة الصغيرة مبيعاً في السوق المصري، من 4.5 إلى 10 لتر، مع السعر وقدرة الشحن.",
+      "buying": "5 إلى 6 لتر كافية لأسرة من 3 إلى 4 أفراد. 8 لتر وأكثر للأسرة الكبيرة أو لو بتطبخ دفعة واحدة. القلاية ذات النافذة الشفافة أسهل في المتابعة. القدرة بالوات تحدد سرعة الطهي والتسوية.",
+      "models": [
+        {
+          "name": "Midea MF-CY85WK — Wide Max",
+          "capacity": "9 لتر",
+          "note": "سعة كبيرة بسعر متوسط، من ميديا.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 5649,
+              "url": "https://www.jumia.com.eg/midea-9-litres-wide-max-series-with-heatxpress-technology-mf-cy85wk-134040736.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Arion AR-9500AFDW — ديجيتال XL",
+          "capacity": "10 لتر",
+          "note": "أكبر سعة في القائمة، 1900 وات.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 5449,
+              "url": "https://www.jumia.com.eg/arion-digital-air-fryer-xl-10l-1900w-high-power-multi-function-model-ar-9500afdw-133633379.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Black+Decker SAF80W-B5",
+          "capacity": "8 لتر",
+          "note": "1700 وات، ماركة معروفة وسعر أقل من 6 آلاف.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 5599,
+              "url": "https://www.jumia.com.eg/black-and-decker-air-fryer-8l-1700w-saf80w-b5-black-133657541.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Philips XL — نافذة طهي",
+          "capacity": "غير محددة باللتر في الإعلان",
+          "note": "13 طريقة طهي وشاشة لمس، أغلى لكن أطول عمراً.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 6199,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%82%D9%84%D8%A7%D9%8A%D8%A9%20%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9%20%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D8%B3%20XL",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "NutriCook — ديجيتال 5 لتر",
+          "capacity": "5 لتر",
+          "note": "نافذة شفافة وإضاءة داخلية، سعر أقل من 5 آلاف.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 4919,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%86%D9%8A%D9%88%D8%AA%D8%B1%D9%8A%20%D9%83%D9%88%D9%83%20%D9%82%D9%84%D8%A7%D9%8A%D8%A9%20%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9%205%20%D9%84%D8%AA%D8%B1",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Kenwood HFP47.000BK — قلاية وشواية",
+          "capacity": "4.5 لتر",
+          "note": "الأصغر في القائمة، مناسب لشخص أو شخصين.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 4799,
+              "url": "https://www.jumia.com.eg/kenwood-hfp47.000bk-air-fryer-and-grill-4.5-litre-134663286.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Bear GM-998B — 8 لتر",
+          "capacity": "8 لتر",
+          "note": "أرخص 8 لتر في القائمة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 3200,
+              "url": "https://www.jumia.com.eg/bear-air-fryer-8l-with-temperature-and-timer-control-black-gold-gm-998b-134784564.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Castle AFS1655 — 5.5 لتر",
+          "capacity": "5.5 لتر",
+          "note": "1650 وات وشاشة لمس و9 برامج جاهزة.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 4529,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%82%D9%84%D8%A7%D9%8A%D8%A9%20%D9%83%D8%A7%D8%B3%D9%84%20AFS1655",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vacuum-cleaners",
+      "name": "مكانس كهربائية",
+      "title": "أسعار المكانس الكهربائية في مصر",
+      "intro": "أسعار المكانس الكهربائية في مصر، بالكيس وبدون كيس، مع السعة والقدرة والسعر. مناسبة لتنظيف المنزل اليومي والموكيت.",
+      "buying": "المكنسة بدون كيس أسهل في التنظيف وأوفر على المدى الطويل. 2000 وات أو أكثر مناسبة للموكيت. لو عندك حساسية، ابحث عن فلتر HEPA. السعة 2 لتر أو أكثر تقلل عدد مرات التفريغ.",
+      "models": [
+        {
+          "name": "Toshiba VC-DR200ACME — بدون كيس",
+          "capacity": "21 لتر حاوية / 2000 وات",
+          "note": "حاوية كبيرة وقدرة عالية، مناسب للمنازل الكبيرة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 7717.63,
+              "url": "https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Panasonic MC-YL635",
+          "capacity": "21 لتر / 2200 وات",
+          "note": "أقوى قدرة في القائمة، سعر أقل من 9 آلاف.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 8899,
+              "url": "https://www.jumia.com.eg/panasonic-vacuum-cleaner-mc-yl635-2200w-black-21l-133876354.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "LG VC5420NNTR — بدون كيس",
+          "capacity": "1.3 لتر / 2000 وات",
+          "note": "حجم صغير وسهل التخزين، مناسب للشقق.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 6512,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%85%D9%83%D9%86%D8%B3%D8%A9%20%D8%A5%D9%84%20%D8%AC%D9%8A%20VC5420NNTR",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Hoover CDCY-P6ME — بدون كيس",
+          "capacity": "3 لتر / 2200 وات",
+          "note": "فلتر HEPA وتقنية إعصارية، مناسب للحساسية.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 6200,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%85%D9%83%D9%86%D8%B3%D8%A9%20%D9%87%D9%88%D9%81%D8%B1%20CDCY-P6ME",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Sokany SK-3389",
+          "capacity": "1000 وات",
+          "note": "أرخص مكنسة في القائمة، للاستخدام الخفيف.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 1950,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D9%85%D9%83%D9%86%D8%B3%D8%A9%20%D8%B3%D9%88%D9%83%D8%A7%D9%86%D9%8A%20SK-3389",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Black+Decker FSM13E1 — ممسحة بخار",
+          "capacity": "380 مل / 1300 وات",
+          "note": "ليست مكنسة: ممسحة بخار للأرضيات والسيراميك.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 3899,
+              "url": "https://www.jumia.com.eg/blackdecker-steam-mop-for-floor-cleaning-1300w-whiteblue-fsm13e1-380ml-135114965.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dishwashers",
+      "name": "غسالات أطباق",
+      "title": "أسعار غسالات الأطباق في مصر",
+      "intro": "أسعار غسالات الأطباق في مصر، من 12 إلى 15 فرد، مع السعة والسعر وعدد البرامج. الأسعار للغسالات القائمة 60 سم.",
+      "buying": "12 فرد كافية لأسرة من 3 إلى 4 أفراد. 15 فرد للأسرة الكبيرة أو العزومات. راجع استهلاك المياه والكهرباء في الملصق، والضمان المحلي مهم في هذا الجهاز.",
+      "models": [
+        {
+          "name": "Toshiba DW-13F8AF — 13 فرد",
+          "capacity": "13 فرد / 6 برامج",
+          "note": "ستانلس ستيل وتجفيف تلقائي، أفضل قيمة في القائمة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 19298,
+              "url": "https://www.jumia.com.eg/toshiba-dw-13f8afss-eg-dishwasher-dw-13-place-6-program-stainless-steel-active-open-dry-131336738.html",
+              "checked": "2026-12-12",
+              "stale": false
+            },
+            {
+              "shop": "Noon Egypt",
+              "price": 22203,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%BA%D8%B3%D8%A7%D9%84%D8%A9%20%D8%A3%D8%B7%D8%A8%D8%A7%D9%82%20%D8%AA%D9%88%D8%B4%D9%8A%D8%A8%D8%A7%2013",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Midea MDWPF1333C — 13 فرد",
+          "capacity": "13 فرد",
+          "note": "أرخص 13 فرد في القائمة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 15777,
+              "url": "https://www.jumia.com.eg/midea-dishwasher-mdwpf1333cs-w-eg-13-place-sets-silver-134040754.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Beko — 13 فرد 60 سم",
+          "capacity": "13 فرد / 5 برامج",
+          "note": "ديجيتال وفضي، من ماركة مشهورة في الأجهزة المنزلية.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 15360,
+              "url": "https://www.jumia.com.eg/beko-dish-washer-60-cm-13-set-5-programs-digital-silver-134978508.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Fresh — 12 فرد",
+          "capacity": "12 فرد / 6 برامج",
+          "note": "أرخص خيار في القائمة، مناسب للاستخدام اليومي البسيط.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 17499,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%BA%D8%B3%D8%A7%D9%84%D8%A9%20%D8%A3%D8%B7%D8%A8%D8%A7%D9%82%20%D9%81%D8%B1%D9%8A%D8%B4%2012",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Midea MDWEF1533GUR — 15 فرد",
+          "capacity": "15 فرد",
+          "note": "سعة كبيرة بأسود، مناسب للعزومات.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 27279,
+              "url": "https://www.jumia.com.eg/midea-dishwaser-mdwef1533gurbs-wu-eg-15-place-sets-black-134040746.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Beko BDFN15420S — 14 فرد",
+          "capacity": "14 فرد / 5 برامج",
+          "note": "نصف حمولة وبخار، لتوفير المياه في الأحمال الصغيرة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 26188,
+              "url": "https://www.jumia.com.eg/beko-dishwasher-14-persons-5-programs-full-size-60-cm-half-load-steam-bdfn15420s-134572001.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Beko BDFN26520XQ — 15 فرد",
+          "capacity": "15 فرد / 6 برامج",
+          "note": "ستانلس ستيل وشاشة LED، الأغلى في القائمة.",
+          "offers": [
+            {
+              "shop": "Noon Egypt",
+              "price": 25999,
+              "url": "https://www.noon.com/egypt-ar/search/?q=%D8%BA%D8%B3%D8%A7%D9%84%D8%A9%20%D8%A3%D8%B7%D8%A8%D8%A7%D9%82%20%D8%A8%D9%8A%D9%83%D9%88%2015",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        },
+        {
+          "name": "Toshiba DW-15F6AF — 15 فرد",
+          "capacity": "15 فرد / 3 أرفف",
+          "note": "واي فاي وتجفيف تلقائي، لأكبر سعة.",
+          "offers": [
+            {
+              "shop": "Jumia Egypt",
+              "price": 33945,
+              "url": "https://www.jumia.com.eg/toshiba-dish-washer-dw-15f6afg-eg-origin-inverter-dual-inverter-720-cross-wash-spray-ultraviolet-rays-led-turbo-plus-auto-open-dry-wifi-3racks15-place-sets-black-134480935.html",
+              "checked": "2026-12-12",
+              "stale": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
